@@ -7,9 +7,9 @@
 
 Name:       %{?scl_prefix}nodejs-abbrev
 Version:    1.0.7
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    Abbreviation calculator for Node.js
-License:    MIT
+License:    ISC
 URL:        https://github.com/isaacs/abbrev-js
 Source0:    http://registry.npmjs.org/abbrev/-/abbrev-%{version}.tgz
 BuildArch:  noarch
@@ -42,6 +42,9 @@ tap test.js --cov
 %doc README.md LICENSE
 
 %changelog
+* Thu Jun 09 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.7-2
+- Resolves: rhbz#1334856 , fixes wrong license
+
 * Sun Feb 14 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.7-1
 - Update
 
